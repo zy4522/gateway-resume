@@ -1,0 +1,5 @@
+{
+  "notify_channel": "feishu",
+  "notify_target": "",
+  "notify_agent": "main"
+}
